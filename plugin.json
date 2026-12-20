@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "aeo-inspector-answer-check",
+  "displayName": "AEO Inspector – Customer Answer Check",
+  "version": "1.0.0",
+  "description": "Check a redesigned page against approved customer answers. Flag missing terms, conflicting fees and changed wording with local line references.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Run the fictional repair shop demo and show which answers need attention before launch.",
+    "Compare my approved answers file with a redesigned HTML page and cite the lines that changed.",
+    "Check the pasted page copy against my approved answers. Give me a short list of questions for the client."
+  ],
+  "author": {
+    "name": "Orion CMD LLC",
+    "url": "https://aeoinspector.com/"
+  },
+  "homepage": "https://github.com/dario933/aeo-inspector-answer-check#readme",
+  "repository": "https://github.com/dario933/aeo-inspector-answer-check",
+  "license": "MIT",
+  "keywords": [
+    "aeo",
+    "seo",
+    "site migration",
+    "agency",
+    "content audit",
+    "customer answers",
+    "redesign"
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "visit-fee",
+    "label": "What does a service visit cost?",
+    "answer": "$89 per visit."
+  },
+  {
+    "id": "hours",
+    "label": "When can I book a repair?",
+    "answer": "Monday through Saturday, 8 am to 6 pm."
+  },
+  {
+    "id": "estimate",
+    "label": "Is the estimate free?",
+    "answer": "The estimate is free when you book a repair."
+  },
+  {
+    "id": "area",
+    "label": "Which areas do you serve?",
+    "answer": "We serve Columbus and Dublin, Ohio."
+  },
+  {
+    "id": "parts",
+    "label": "How long are parts covered?",
+    "answer": "Replacement parts are covered for 90 days."
+  }
+]
